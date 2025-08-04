@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>lets_begin</title>
+  <style>
+    body {
+      background-color: #000;
+      color: #0f0;
+      font-family: monospace;
+      text-align: center;
+      margin-top: 100px;
+    }
+    input {
+      padding: 8px;
+      font-size: 16px;
+    }
+    button {
+      padding: 8px 20px;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Введите пароль</h1>
+  <input type="password" id="password">
+  <button onclick="check()">Войти</button>
+
+  <script>
+    function check() {
+      const pass = document.getElementById("password").value;
+      if (pass === "веревка") {
+        window.location.href = "secret.html";
+      } else {
+        alert("Неверный пароль");
+      }
+    }
+  </script>
+</body>
+</html>
